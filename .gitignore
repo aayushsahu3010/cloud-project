@@ -1,2 +1,9 @@
 __pycache__/
 checkpoints/
+results/
+aware_env/
+*.log
+*.pth.tar
+*.txt
+!research_paper_draft.txt
+!README.md
