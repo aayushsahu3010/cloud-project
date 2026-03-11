@@ -1,0 +1,1 @@
+ docker rm -f $(docker ps -aq) ; docker build --build-arg AWS_ACCESS_KEY_ID=REDACTED --build-arg AWS_SECRET_ACCESS_KEY=REDACTED --build-arg STRIPE_PUBLIC_KEY=REDACTED --build-arg STRIPE_SECRET_KEY=REDACTED . -t dev2 && docker run -d --name dev2 dev2 && docker exec -it $(docker ps -aqf "name=dev2") bash /run.sh
